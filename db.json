@@ -1,0 +1,151 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "React Conference 2026",
+      "description": "Annual React developers conference with workshops, speakers, and networking.",
+      "category": "Technology",
+      "date": "2026-07-15",
+      "time": "09:00 AM",
+      "location": "Toronto, Canada",
+      "venue": "Metro Convention Centre",
+      "organizerName": "Tech Events Inc",
+      "ticketTypes": [
+        {
+          "id": "1",
+          "name": "General",
+          "price": 99,
+          "available": 100
+        },
+        {
+          "id": "2",
+          "name": "VIP",
+          "price": 299,
+          "available": 20
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Summer Music Night",
+      "description": "A live music event featuring local artists and food vendors.",
+      "category": "Music",
+      "date": "2026-06-05",
+      "time": "07:00 PM",
+      "location": "Brampton, Canada",
+      "venue": "Garden Square",
+      "organizerName": "Music Club",
+      "ticketTypes": [
+        {
+          "id": "1",
+          "name": "Regular",
+          "price": 40,
+          "available": 80
+        },
+        {
+          "id": "2",
+          "name": "Premium",
+          "price": 75,
+          "available": 30
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Community Art Expo",
+      "description": "Explore paintings, digital art, handmade crafts, and student artwork.",
+      "category": "Arts",
+      "date": "2026-06-20",
+      "time": "11:00 AM",
+      "location": "Mississauga, Canada",
+      "venue": "Art Gallery Hall",
+      "organizerName": "Creative Arts Group",
+      "ticketTypes": [
+        {
+          "id": "1",
+          "name": "Entry",
+          "price": 0,
+          "available": 150
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Football Championship",
+      "description": "Exciting local football championship final match.",
+      "category": "Sports",
+      "date": "2026-09-10",
+      "time": "05:00 PM",
+      "location": "Etobicoke, Canada",
+      "venue": "Community Stadium",
+      "organizerName": "Sports Canada",
+      "ticketTypes": [
+        {
+          "id": "1",
+          "name": "Standard",
+          "price": 55,
+          "available": 120
+        },
+        {
+          "id": "2",
+          "name": "Front Row",
+          "price": 120,
+          "available": 25
+        }
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "userId": "user1",
+      "eventId": "1",
+      "eventTitle": "React Conference 2026",
+      "eventDate": "2026-07-15",
+      "tickets": [
+        {
+          "type": "General",
+          "quantity": 2,
+          "price": 99
+        }
+      ],
+      "attendees": [
+        {
+          "name": "John Doe",
+          "email": "john@example.com",
+          "phone": "1234567890"
+        }
+      ],
+      "totalAmount": 198,
+      "status": "cancelled",
+      "bookingDate": "2026-05-28",
+      "referenceNumber": "BK123456"
+    },
+    {
+      "userId": "user1",
+      "eventId": "2",
+      "eventTitle": "Summer Music Night",
+      "eventDate": "2026-06-05",
+      "tickets": [
+        {
+          "type": "Regular",
+          "quantity": 1,
+          "price": 40
+        }
+      ],
+      "attendees": [
+        {
+          "name": "bfbb",
+          "email": "gjjg@nvfnvf.com",
+          "phone": "24353663737"
+        }
+      ],
+      "totalAmount": 40,
+      "status": "confirmed",
+      "bookingDate": "2026-05-31",
+      "referenceNumber": "BK1780189985121",
+      "id": "vd0i6DejIqI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
